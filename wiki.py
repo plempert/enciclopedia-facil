@@ -267,7 +267,7 @@ def progress_chart(rows):
         dots += (f'<g class="point" tabindex="0" role="img" aria-label="{date}: {w} páginas escritas, {m} páginas que faltan">'
                  f'<circle cx="{px:.1f}" cy="{py:.1f}" r="13" fill="transparent"/>'
                  + (f'<circle class="dot" cx="{px:.1f}" cy="{py:.1f}" r="4.5"/>' if last or len(rows) <= 40 else "")
-                 + (f'<text class="end" x="{px - 9:.1f}" y="{py + (21 if falling else -9):.1f}" text-anchor="end">{m}</text>' if last else "")
+                 + (f'<text class="end" x="{px if falling else px - 9:.1f}" y="{py + (22 if falling else -9):.1f}" text-anchor="{"middle" if falling else "end"}">{m}</text>' if last else "")
                  + f'<g class="tip"><rect x="{tip - 72:.1f}" y="{ty:.1f}" width="144" height="38" rx="3"/>'
                  f'<text x="{tip:.1f}" y="{ty + 16:.1f}" text-anchor="middle">{w} escritas</text>'
                  f'<text x="{tip:.1f}" y="{ty + 31:.1f}" text-anchor="middle">{m} faltan</text></g></g>')
