@@ -15,4 +15,4 @@ El *golf* es un [deporte] con una [pelota] [pequeña|pequeño] y [blanca|blanco]
 Un [campo] de golf tiene casi siempre 18 [hoyos|hoyo]. [Gana|ganar] la [persona] que [usa|usar] menos [golpes|golpe]. En muchos [deportes|deporte] es [bueno] tener más [puntos|punto], pero aquí es [bueno] tener menos.
 
 ## Un deporte lento
-Un [partido] de golf [dura|duro] unas cuatro [horas|hora]. Los [jugadores|jugador] [caminan|caminar] varios [kilómetros|kilómetro] y [hablan|hablar] mucho.
+Un [partido] de golf [dura|durar] unas cuatro [horas|hora]. Los [jugadores|jugador] [caminan|caminar] varios [kilómetros|kilómetro] y [hablan|hablar] mucho.

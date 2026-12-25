@@ -16,7 +16,7 @@ El *baloncesto* es un [deporte] con [pelota]. [Juegan|jugar] dos [equipos|equipo
 Los [jugadores|jugador] [corren|correr], [saltan|saltar] y [lanzan|lanzar] la [pelota] a la canasta. La canasta está a tres [metros|metro] del [piso], más o menos. Una canasta [da|dar] dos o tres [puntos|punto].
 
 ## Personas altas
-Muchos [jugadores|jugador] son muy [altos|alto]. Pero una [persona] [baja|bajar] y [rápida|rápido] también puede [jugar] muy bien.
+Muchos [jugadores|jugador] son muy [altos|alto]. Pero una [persona] [baja|bajo] y [rápida|rápido] también puede [jugar] muy bien.
 
 ## La palabra
 «[Balón|pelota]» es una [pelota] [grande]. «Cesto» es una [caja] sin [tapa]. Con estas dos [palabras|palabra] [hacemos|hacer] «baloncesto». En [América|américa] muchas [personas|persona] [dicen|decir] «básquetbol».
