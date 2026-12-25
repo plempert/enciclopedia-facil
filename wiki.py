@@ -476,8 +476,9 @@ class Site:
     def wanted(self):
         rows = "".join(f"<li>{self.link(s, title_of(s), '../')} <small>desde {self.links(by, '../')}</small></li>"
                        for s, by in self.missing)
-        main = ("<h1>Páginas que faltan</h1><p>Estas páginas todavía no existen. Las más necesarias están primero.</p>"
-                f"<ol>{rows}</ol>")
+        body = ("<p>Estas páginas todavía no existen. Las más necesarias están primero.</p>"
+                f"<ol>{rows}</ol>") if rows else "<p>No falta ninguna página. Todos los enlaces tienen su página.</p>"
+        main = f"<h1>Páginas que faltan</h1>{body}"
         return self.layout(f"Páginas que faltan - {NAME}", main, "../", index=False)
 
     def progress(self):
@@ -487,7 +488,10 @@ class Site:
             rows = [r for r in rows if r[1] != written] + [(datetime.date.today().isoformat(), written, missing)]
         peak = max(rows, key=lambda r: r[2])
         rate = added_per_page(rows)
-        if missing < peak[2]:
+        if not missing:
+            turn = f"¡No falta ninguna página! El punto más alto fue de {peak[2]} páginas que faltan, con {peak[1]} páginas escritas."
+            rate = None
+        elif missing < peak[2]:
             turn = f"La lista ya baja. Su punto más alto fue de {peak[2]} páginas que faltan, con {peak[1]} páginas escritas."
         else:
             turn = "La lista todavía sube. El punto más alto es hoy."
