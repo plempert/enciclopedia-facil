@@ -2,7 +2,7 @@
 category: Mundo y sociedad
 picture: argentina 16 20 68 60
 alt: La bandera de Argentina
-see: américa, español, país
+see: américa, español, país, empanada
 ---
 
 | Es | un [país]

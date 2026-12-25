@@ -2,7 +2,7 @@
 category: Mundo y sociedad
 picture: globe 10 14 38 68, tea 56 14 38 54
 alt: El mundo y una taza de té
-see: mundo, japón, continente
+see: mundo, japón, continente, tigre
 ---
 
 | Es | un [continente]

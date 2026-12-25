@@ -2,7 +2,7 @@
 category: Naturaleza
 picture: beach 8 12 84 78
 alt: Una playa con un paraguas
-see: mar, arena, verano
+see: mar, arena, verano, cangrejo
 ---
 
 | Tiene | [arena], [olas|ola], [sol]

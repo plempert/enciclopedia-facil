@@ -2,7 +2,7 @@
 category: Animales
 picture: wolf 14 14 36 66, moon 62 36 28 48
 alt: Un lobo y la luna
-see: perro, bosque, cazar
+see: perro, bosque, cazar, ciervo
 night: yes
 ---
 

@@ -2,7 +2,7 @@
 category: Cuerpo
 picture: icecream 8 8 26 82, apple 38 12 28 54, gift 70 12 24 48
 alt: Un helado, una manzana y un regalo dulce
-see: azúcar, miel, sabor
+see: azúcar, miel, sabor, galleta
 ---
 
 | Palabra | [adjetivo] y [sustantivo]

@@ -2,7 +2,7 @@
 category: Naturaleza
 picture: forest 8 10 84 80
 alt: Un bosque
-see: árbol, animal, naturaleza
+see: árbol, animal, naturaleza, ciervo
 ---
 
 | Tiene | [árboles|árbol], [plantas|planta], [animales|animal]

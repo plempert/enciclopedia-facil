@@ -2,7 +2,7 @@
 category: Animales
 picture: elephant 10 6 80 84
 alt: Un elefante gris
-see: animal, mamífero, grande
+see: animal, mamífero, grande, zoológico
 ---
 
 | Tipo | [mamífero]

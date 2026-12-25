@@ -2,7 +2,7 @@
 category: Naturaleza
 picture: jungle 12 10 76 76
 alt: Una selva
-see: árbol, lluvia, animal
+see: árbol, lluvia, animal, loro
 ---
 
 | Hay | [árboles|árbol] [altos|alto], [lluvia], muchos [animales|animal]

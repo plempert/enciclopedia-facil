@@ -2,7 +2,7 @@
 category: Comida y bebida
 picture: bread 16 20 68 62
 alt: Pan
-see: comida, horno, desayuno
+see: comida, horno, desayuno, empanada
 ---
 
 | Es | [comida]

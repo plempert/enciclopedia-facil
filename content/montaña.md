@@ -2,7 +2,7 @@
 category: Naturaleza
 picture: mountain 6 6 88 86
 alt: Una montaña con nieve
-see: volcán, subir, nieve
+see: volcán, subir, nieve, valle
 ---
 
 | Es | [alta|alto]

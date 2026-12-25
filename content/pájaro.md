@@ -2,7 +2,7 @@
 category: Animales
 picture: bird 20 6 60 86
 alt: Un pájaro rojo
-see: animal, pez
+see: animal, pez, loro
 ---
 
 | Patas | dos

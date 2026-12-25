@@ -2,7 +2,7 @@
 category: Naturaleza
 picture: sea 0 0 100 56, sun 66 58 26 38, fish 20 12 26 26
 alt: El mar, el sol y un pez
-see: océano, playa, ola
+see: océano, playa, ola, delfín
 ---
 
 | Es | [agua] [salada|salado]

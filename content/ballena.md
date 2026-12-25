@@ -2,7 +2,7 @@
 category: Animales
 picture: whale 12 14 76 72
 alt: Una ballena
-see: mar, mamífero, grande
+see: mar, mamífero, grande, delfín
 ---
 
 | Tipo | [mamífero]

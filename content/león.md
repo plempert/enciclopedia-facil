@@ -2,7 +2,7 @@
 category: Animales
 picture: lion 24 10 52 78
 alt: Un león
-see: gato, áfrica, cazar
+see: gato, áfrica, cazar, tigre
 ---
 
 | Tipo | [mamífero]

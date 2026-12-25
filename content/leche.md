@@ -2,7 +2,7 @@
 category: Comida y bebida
 picture: milk 14 6 34 88, milkglass 56 10 28 62
 alt: Leche en una caja y en un vaso
-see: vaca, queso, bebé
+see: vaca, queso, bebé, galleta
 ---
 
 | Es | un [líquido]
