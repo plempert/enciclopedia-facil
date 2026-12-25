@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "wiki", "runtimeExecutable": "python3", "runtimeArgs": ["wiki.py", "serve"], "port": 8000 }
+  ]
+}

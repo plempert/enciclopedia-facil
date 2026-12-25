@@ -1,0 +1,8 @@
+.env
+site/
+__pycache__/
+.DS_Store
+# voice comparison, not used by the site
+audio/*/index.html
+audio/*/Aoede-*
+audio/*/Charon-*
