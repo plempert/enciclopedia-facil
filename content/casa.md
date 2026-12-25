@@ -1,5 +1,5 @@
 ---
-category: Personas y casa
+category: Casa
 picture: house 14 4 72 92
 alt: Una casa blanca
 see: vivir, persona

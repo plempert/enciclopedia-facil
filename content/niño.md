@@ -1,5 +1,5 @@
 ---
-category: Personas y casa
+category: Familia y personas
 picture: child 28 4 44 92
 alt: Un niño
 see: bebé, familia, escuela

@@ -1,5 +1,5 @@
 ---
-category: Naturaleza
+category: Animales
 picture: paw 26 10 48 80
 alt: La huella de un gato
 see: animal, gato, pájaro

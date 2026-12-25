@@ -1,5 +1,5 @@
 ---
-category: Personas y casa
+category: Familia y personas
 picture: person 28 4 44 92
 alt: Una persona
 see: casa, vivir, familia
