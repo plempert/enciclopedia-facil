@@ -2,7 +2,7 @@
 category: Arte y ocio
 picture: palette 8 18 38 56, drawing 52 18 42 56
 alt: Pinturas y un cuadro
-see: artista, museo, pintura
+see: artista, museo, pintura, escultura
 ---
 
 | Ejemplos | [pintura], [música], [baile], [cine]

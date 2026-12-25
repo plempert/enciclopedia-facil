@@ -2,7 +2,7 @@
 category: Mundo y sociedad
 picture: globe 20 6 60 88
 alt: En el mundo hay muchos países
-see: mundo, ciudad, bandera
+see: mundo, ciudad, bandera, geografía
 ---
 
 | Tiene | [ciudades|ciudad], [leyes|ley], una [bandera]

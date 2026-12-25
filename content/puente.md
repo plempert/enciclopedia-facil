@@ -2,7 +2,7 @@
 category: Ciudad y lugares
 picture: bridge 12 18 76 60
 alt: Un puente sobre el agua
-see: río, calle, camino
+see: río, calle, camino, ingeniero
 ---
 
 | Pasa sobre | un [río], una [calle]

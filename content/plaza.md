@@ -2,7 +2,7 @@
 category: Ciudad y lugares
 picture: church 10 10 32 74, tree 44 14 22 54, park 68 14 28 44
 alt: Una iglesia, un árbol y un banco
-see: pueblo, ciudad, mercado
+see: pueblo, ciudad, mercado, fuente
 ---
 
 | Lugar | el [centro] del [pueblo]

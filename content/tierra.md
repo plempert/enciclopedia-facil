@@ -2,7 +2,7 @@
 category: Naturaleza
 picture: globe 8 14 44 74, sprout 60 8 32 60
 alt: La Tierra y una planta en la tierra
-see: mundo, planeta, luna
+see: mundo, planeta, luna, terremoto
 ---
 
 | La Tierra es | un [planeta]

@@ -2,7 +2,7 @@
 category: Ciudad y lugares
 picture: park 10 10 80 76
 alt: Un parque con un árbol
-see: árbol, ciudad, jugar
+see: árbol, ciudad, jugar, fuente
 ---
 
 | Lugar | la [ciudad]

@@ -2,7 +2,7 @@
 category: Ciudad y lugares
 picture: map 12 14 76 72
 alt: Un mapa con un río
-see: lugar, camino, norte
+see: lugar, camino, norte, geografía
 ---
 
 | Muestra | [calles|calle], [ríos|río], [ciudades|ciudad], [países|país]

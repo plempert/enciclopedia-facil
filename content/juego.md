@@ -2,7 +2,7 @@
 category: Arte y ocio
 picture: dice 6 18 40 48, ball 50 14 20 36, shapes 74 14 22 38
 alt: Dados, una pelota y formas de colores
-see: jugar, deporte, ajedrez
+see: jugar, deporte, ajedrez, cartas, pasatiempo
 ---
 
 | Para | tener [alegría], [aprender]

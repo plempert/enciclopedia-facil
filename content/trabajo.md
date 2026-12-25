@@ -2,7 +2,7 @@
 category: Trabajo
 picture: doctor 6 4 34 90, hammer 42 12 24 58, book 68 16 30 40
 alt: Un médico, un martillo y un libro
-see: trabajar, dinero, jefe
+see: trabajar, dinero, jefe, sueldo
 ---
 
 | Ejemplos | [médico], [maestro], [cocinero]

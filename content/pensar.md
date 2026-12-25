@@ -2,7 +2,7 @@
 category: Acciones
 picture: brain 6 6 44 56, thought 46 40 48 56
 alt: Un cerebro y una idea
-see: cerebro, idea, creer
+see: cerebro, idea, creer, filosofía
 ---
 
 | Palabra | [verbo]

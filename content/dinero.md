@@ -2,7 +2,7 @@
 category: Dinero y compras
 picture: money 16 14 68 70
 alt: Un billete y unas monedas
-see: pagar, trabajo, banco
+see: pagar, trabajo, banco, sueldo
 ---
 
 | Es de | [papel], [metal]

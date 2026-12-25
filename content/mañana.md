@@ -2,7 +2,7 @@
 category: Tiempo
 picture: sun 30 20 40 60, house 2 4 26 40, bird 74 40 22 36
 alt: El sol sale por la mañana
-see: día, tarde, desayuno
+see: día, tarde, desayuno, hoy
 ---
 
 | Parte de | el [día]

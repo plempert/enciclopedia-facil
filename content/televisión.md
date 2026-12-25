@@ -2,7 +2,7 @@
 category: Tecnología
 picture: screen 12 12 50 72, catsleep 64 14 32 34
 alt: Una televisión y un gato que duerme
-see: pantalla, película, noticia
+see: pantalla, película, noticia, periodista
 ---
 
 | Tiene | una [pantalla], [sonido]

@@ -2,7 +2,7 @@
 category: Fiestas y tradiciones
 picture: balloons 6 12 28 78, cake 38 10 34 60, gift 76 12 20 40
 alt: Globos, un pastel y un regalo
-see: cumpleaños, bailar, música
+see: cumpleaños, bailar, música, circo
 ---
 
 | Hay | [música], [comida], [amigos|amigo]

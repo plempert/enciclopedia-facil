@@ -2,7 +2,7 @@
 category: Escuela y conocimiento
 picture: board 8 20 46 62, child 62 8 28 78
 alt: Una clase con un maestro
-see: escuela, maestro, estudiante
+see: escuela, maestro, estudiante, lección
 ---
 
 | Es | un [momento] para [aprender]

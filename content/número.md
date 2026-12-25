@@ -2,7 +2,7 @@
 category: Escuela y conocimiento
 picture: numbers 10 24 80 52
 alt: Los números uno, dos y tres
-see: contar, matemáticas, cero
+see: contar, matemáticas, cero, suma
 ---
 
 | Ejemplos | uno, dos, tres

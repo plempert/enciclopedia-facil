@@ -2,7 +2,7 @@
 category: Viajes y transporte
 picture: plane 14 22 72 56
 alt: Un avión
-see: volar, viaje, aeropuerto
+see: volar, viaje, aeropuerto, helicóptero, piloto
 ---
 
 | Va por | el [aire]

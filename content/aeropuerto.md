@@ -2,7 +2,7 @@
 category: Viajes y transporte
 picture: plane 8 34 46 48, tower2 60 8 28 82
 alt: Un avión y una torre
-see: avión, viaje, maleta
+see: avión, viaje, maleta, piloto
 ---
 
 | Hay | [aviones|avión], [maletas|maleta], [tiendas|tienda]

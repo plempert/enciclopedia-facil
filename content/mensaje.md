@@ -2,7 +2,7 @@
 category: Tecnología
 picture: envelope 6 16 48 62, phone 64 8 26 80
 alt: Una carta y un teléfono
-see: escribir, teléfono, palabra
+see: escribir, teléfono, palabra, correo
 ---
 
 | Lo mandamos con | un [teléfono], una [carta]

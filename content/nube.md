@@ -2,7 +2,7 @@
 category: Clima y estaciones
 picture: cloud 8 34 52 50, cloud 56 12 38 38
 alt: Dos nubes
-see: lluvia, cielo, tormenta
+see: lluvia, cielo, tormenta, niebla
 ---
 
 | Es de | [agua]

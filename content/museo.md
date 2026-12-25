@@ -2,7 +2,7 @@
 category: Ciudad y lugares
 picture: museum 14 10 72 78
 alt: Un museo
-see: arte, historia, antiguo
+see: arte, historia, antiguo, escultura
 ---
 
 | Tiene | [arte], [cosas|cosa] [antiguas|antiguo]

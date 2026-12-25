@@ -2,7 +2,7 @@
 category: Naturaleza
 picture: volcano 14 10 72 78
 alt: Un volcán con fuego
-see: montaña, fuego, tierra
+see: montaña, fuego, tierra, terremoto
 ---
 
 | Es | una [montaña] con [fuego] dentro

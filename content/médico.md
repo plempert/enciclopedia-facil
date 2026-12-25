@@ -2,7 +2,7 @@
 category: Trabajo
 picture: doctor 28 4 44 92
 alt: Un médico
-see: hospital, enfermo, medicina
+see: hospital, enfermo, medicina, veterinario
 ---
 
 | Trabaja en | un [hospital]

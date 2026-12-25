@@ -2,7 +2,7 @@
 category: Acciones
 picture: child 8 4 38 88, book 50 16 44 52
 alt: Un niño aprende con un libro
-see: enseñar, escuela, saber
+see: enseñar, escuela, saber, lección
 ---
 
 | Palabra | [verbo]

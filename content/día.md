@@ -2,7 +2,7 @@
 category: Tiempo
 picture: sun 52 42 40 54, house 6 4 50 66
 alt: El sol y una casa de día
-see: noche, sol, semana
+see: noche, sol, semana, hoy
 ---
 
 | Tiene | 24 [horas|hora]

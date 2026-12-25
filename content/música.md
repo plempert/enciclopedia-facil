@@ -2,7 +2,7 @@
 category: Arte y ocio
 picture: guitar 12 6 28 88, note 50 26 30 56
 alt: Una guitarra y una nota
-see: canción, bailar, sonido
+see: canción, bailar, sonido, violín
 ---
 
 | Es | [arte] con [sonidos|sonido]

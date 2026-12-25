@@ -2,7 +2,7 @@
 category: Palabras y gramática
 picture: envelope 14 20 42 54, pen 62 18 30 62
 alt: Una carta y un bolígrafo
-see: mensaje, escribir, papel
+see: mensaje, escribir, papel, correo
 ---
 
 | Es de | [papel]

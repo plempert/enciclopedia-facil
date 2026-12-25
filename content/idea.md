@@ -2,7 +2,7 @@
 category: Emociones e ideas
 picture: brain 6 8 42 58, bulb 56 16 30 72
 alt: Un cerebro y una luz, una idea nueva
-see: pensar, problema, palabra
+see: pensar, problema, palabra, filosofía
 ---
 
 | Está en | la [cabeza]

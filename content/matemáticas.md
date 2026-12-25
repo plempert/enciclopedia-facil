@@ -2,7 +2,7 @@
 category: Escuela y conocimiento
 picture: sum 8 34 50 38, ruler 62 34 32 22, shapes 34 10 32 24
 alt: Números, una regla y formas
-see: número, contar, escuela
+see: número, contar, escuela, suma
 ---
 
 | Hablan de | [números|número], [formas|forma]

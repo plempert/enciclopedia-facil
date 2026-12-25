@@ -2,7 +2,7 @@
 category: Viajes y transporte
 picture: boat 24 6 52 88
 alt: Un barco en el mar
-see: mar, viaje, isla
+see: mar, viaje, isla, puerto
 ---
 
 | Va por | el [agua]
