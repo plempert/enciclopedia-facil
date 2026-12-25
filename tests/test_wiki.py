@@ -164,5 +164,18 @@ class Progress(unittest.TestCase):
         self.assertEqual(len(wiki.sentences(text)), 3)
 
 
+class Topics(unittest.TestCase):
+    def test_every_page_is_on_its_topic_page_and_home_lists_every_topic(self):
+        site = wiki.Site()
+        files, home = site.files(), Links(site.home()).found
+        for category, slugs in site.groups():
+            name = f"tema/{wiki.topic_slug(category)}/"
+            self.assertIn(name, [href for href, _ in home])
+            shown = [unquote(href) for href, _ in Links(files[name + "index.html"]).found]
+            for slug in slugs:
+                self.assertIn(f"../../wiki/{slug}/", shown)
+                self.assertIn(f"../../{name}", [h for h, _ in Links(files[f"wiki/{slug}/index.html"]).found])
+
+
 if __name__ == "__main__":
     unittest.main()

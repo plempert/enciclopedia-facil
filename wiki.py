@@ -48,6 +48,14 @@ def fold(text):
     return "".join(c for c in text if not unicodedata.combining(c))
 
 
+def topic_slug(category):
+    return re.sub(r"\W+", "-", fold(category)).strip("-")
+
+
+def count_pages(n):
+    return "1 página" if n == 1 else f"{n} páginas"
+
+
 def title_of(slug):
     text = slug.replace("_", " ")
     return text[0].upper() + text[1:]
@@ -359,7 +367,7 @@ class Site:
         see = f'<p class="box"><b>Véase también:</b> {self.links(page["see"], root)}</p>' if page["see"] else ""
         more = self.neighbours(page)
         more = f'<p class="box"><b>Más sobre {escape(page["category"].lower())}:</b> {self.links(more, root)}</p>' if more else ""
-        category = f'<p class="box"><b>Categoría:</b> <a href="{root}todas/#{quote(fold(page["category"]).replace(" ", "-"))}">{escape(page["category"])}</a></p>'
+        category = f'<p class="box"><b>Categoría:</b> {self.topic_link(page["category"], root)}</p>'
         player = ""
         if clips:
             data = escape(json.dumps({s: [f"{root}audio/{quote(page['slug'])}/{c}" for c in names] for s, names in clips.items()}))
@@ -401,22 +409,39 @@ class Site:
             found[page["category"]].append(slug)
         return [(c, sorted(found[c], key=fold)) for c in sorted(found, key=fold)]
 
+    def topic_link(self, category, root):
+        return f'<a href="{root}tema/{topic_slug(category)}/">{escape(category)}</a>'
+
+    def topic_list(self, root, skip=""):
+        """Every topic with its number of pages. app.js adds how many of them the reader has visited."""
+        return '<ul class="topics">' + "".join(
+            f'<li>{self.topic_link(c, root)} <small data-topic="{topic_slug(c)}">{count_pages(len(slugs))}</small></li>'
+            for c, slugs in self.groups() if c != skip) + "</ul>"
+
+    def topic(self, category, slugs):
+        root = "../../"
+        words = "".join(f"<li>{self.link(s, title_of(s), root)}</li>" for s in slugs)
+        main = f"""<h1>{escape(category)}</h1>
+<p class="tagline"><span data-topic="{topic_slug(category)}">{count_pages(len(slugs))}</span></p>
+<ul class="words">{words}</ul>
+<h2>Otros temas</h2>
+{self.topic_list(root, skip=category)}"""
+        return self.layout(f"{category} - {NAME}", main, root)
+
     def home(self):
         page = self.pages.get(FEATURED) or next(iter(self.pages.values()))
         lead = " ".join(self.rich(s, "") for s in page["sections"][0]["paragraphs"][0])
-        topics = "".join(f"<div><h3>{escape(c)}</h3><p>{self.links(slugs, '')}</p></div>" for c, slugs in self.groups())
-        count = len(self.pages)
         main = f"""<div class="welcome"><h1>Bienvenidos a {NAME}</h1>
-<p>Aprende español con páginas cortas y fáciles. Hay {count} {"página" if count == 1 else "páginas"}.</p>
+<p>Aprende español con páginas cortas y fáciles. Hay {count_pages(len(self.pages))}.</p>
 <p id="progress" hidden></p></div>
 <div class="home"><section class="featured"><h2>Página destacada</h2>
 {draw(page["picture"], self.drawings, 400, 300)}
 <p>{lead}</p><p>{self.link(page["slug"], "Leer más", "")}</p></section>
-<section><h2>Temas</h2>{topics}</section></div>"""
+<section><h2>Temas</h2>{self.topic_list("")}</section></div>"""
         return self.layout(NAME, main, "./")
 
     def all_pages(self):
-        groups = "".join(f'<h2 id="{escape(fold(c).replace(" ", "-"))}">{escape(c)}</h2><ul>'
+        groups = "".join(f'<h2>{self.topic_link(c, "../")}</h2><ul class="words">'
                          + "".join(f"<li>{self.link(s, title_of(s), '../')}</li>" for s in slugs) + "</ul>"
                          for c, slugs in self.groups())
         return self.layout(f"Todas las páginas - {NAME}", f'<h1>Todas las páginas</h1><p id="progress" hidden></p>{groups}', "../")
@@ -458,7 +483,7 @@ class Site:
                 for shown, target in links_in(text):
                     if target in words:
                         words[target].add(shown)
-        rows = [[title_of(s), quote(s), sorted({fold(w) for w in words[s]})] for s in sorted(self.pages, key=fold)]
+        rows = [[title_of(s), quote(s), sorted({fold(w) for w in words[s]}), topic_slug(self.pages[s]["category"])] for s in sorted(self.pages, key=fold)]
         return "const PAGES = " + json.dumps(rows, ensure_ascii=False) + ";\n"
 
     def files(self):
@@ -474,6 +499,8 @@ class Site:
         out |= {"index.html": self.home(), "todas/index.html": self.all_pages(), "faltan/index.html": self.wanted(),
                 "progreso/index.html": self.progress(),
                 "assets/pages.js": self.search_index()}
+        for category, slugs in self.groups():
+            out[f"tema/{topic_slug(category)}/index.html"] = self.topic(category, slugs)
         for slug, by in self.missing:
             out[f"wiki/{slug}/index.html"] = self.not_written(slug, by)
         for name in ("style.css", "app.js"):

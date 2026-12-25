@@ -24,6 +24,11 @@ function paintSeen() {
     line.textContent = `Has visitado ${count} de ${PAGES.length} páginas.`;
     line.hidden = !count;
   }
+  document.querySelectorAll('[data-topic]').forEach((el) => {
+    const all = PAGES.filter((p) => p[3] === el.dataset.topic);
+    const been = all.filter((p) => seen.has(decodeURIComponent(p[1]))).length;
+    if (been) el.textContent = `${been} de ${all.length} ${all.length === 1 ? 'visitada' : 'visitadas'}`;
+  });
 }
 paintSeen();
 addEventListener('pageshow', (e) => { if (e.persisted) paintSeen(); }); // coming back with the Back button

@@ -68,6 +68,14 @@ figcaption { padding: 6px 4px 2px; font-size: 14px; line-height: 1.4; }
 .home section { flex: 1 1 300px; }
 .featured .picture { max-width: 400px; }
 main small { color: var(--soft); }
+.topics, .words { margin: 8px 0 24px; padding: 0; list-style: none; }
+.topics { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0 28px; }
+.topics li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0; border-bottom: 1px solid #e4e6e9; }
+.topics a { flex: 1; padding: 9px 0; }
+.topics small { flex: none; font-size: 13px; }
+.words { columns: 140px; column-gap: 28px; }
+.words li { break-inside: avoid; padding: 0; }
+.words a { display: block; padding: 7px 0; }
 main li { padding: 3px 0; }
 footer { border-top: 1px solid var(--thin); font-size: 14px; color: var(--soft); }
 footer a { display: inline-block; padding: 8px 16px 8px 0; }
