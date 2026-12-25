@@ -257,10 +257,11 @@ def progress_chart(rows):
         px, py, last = x(w), y(m), i == len(rows) - 1
         tip = min(max(px, left + 72), width - right - 72)
         ty = py - 50 if py - 50 > 2 else py + 14
+        falling = len(rows) > 1 and rows[-1][2] < rows[-2][2]  # keep the last label clear of the line
         dots += (f'<g class="point" tabindex="0" role="img" aria-label="{date}: {w} páginas escritas, {m} páginas que faltan">'
                  f'<circle cx="{px:.1f}" cy="{py:.1f}" r="13" fill="transparent"/>'
                  + (f'<circle class="dot" cx="{px:.1f}" cy="{py:.1f}" r="4.5"/>' if last or len(rows) <= 40 else "")
-                 + (f'<text class="end" x="{px - 9:.1f}" y="{py - 9:.1f}" text-anchor="end">{m}</text>' if last else "")
+                 + (f'<text class="end" x="{px - 9:.1f}" y="{py + (21 if falling else -9):.1f}" text-anchor="end">{m}</text>' if last else "")
                  + f'<g class="tip"><rect x="{tip - 72:.1f}" y="{ty:.1f}" width="144" height="38" rx="3"/>'
                  f'<text x="{tip:.1f}" y="{ty + 16:.1f}" text-anchor="middle">{w} escritas</text>'
                  f'<text x="{tip:.1f}" y="{ty + 31:.1f}" text-anchor="middle">{m} faltan</text></g></g>')
