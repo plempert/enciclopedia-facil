@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent
 CONTENT, ASSETS, AUDIO, SITE = (ROOT / d for d in ("content", "assets", "audio", "site"))
 PROGRESS = ROOT / "progress.csv"
 NAME = "Enciclopedia Fácil"
+SHORT_NAME = "Enciclopedia"  # under the icon on a phone
 FEATURED = "gato"
 
 # Recorded audio. record.py makes the clips; the site only plays the ones that already exist.
@@ -46,6 +47,19 @@ def fold(text):
     """Lower case without accents, so a search for “raton” finds “Ratón”."""
     text = unicodedata.normalize("NFD", text.lower())
     return "".join(c for c in text if not unicodedata.combining(c))
+
+
+def manifest():
+    """The name and icons a phone or computer uses when the site is added as an app."""
+    def icon(name, size, purpose):
+        return {"src": f"assets/icons/{name}", "sizes": size, "type": "image/png", "purpose": purpose}
+    return json.dumps({
+        "name": NAME, "short_name": SHORT_NAME, "lang": "es", "start_url": "./", "scope": "./",
+        "display": "standalone", "display_override": ["minimal-ui", "standalone"],  # minimal-ui keeps a Back button
+        "background_color": "#ffffff", "theme_color": "#ffffff",
+        "icons": [icon("icon-192.png", "192x192", "any"), icon("icon-512.png", "512x512", "any"),
+                  icon("maskable-512.png", "512x512", "maskable")],
+    }, ensure_ascii=False, indent=2) + "\n"
 
 
 def topic_slug(category):
@@ -314,6 +328,11 @@ class Site:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title>{robots}
+<link rel="icon" type="image/svg+xml" href="{root}assets/icons/icon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="{root}assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="{root}assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="{root}manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="{SHORT_NAME}">
 <link rel="stylesheet" href="{root}assets/style.css">
 <script src="{root}assets/pages.js" defer></script>
 <script src="{root}assets/app.js" defer></script>
@@ -505,6 +524,10 @@ class Site:
             out[f"wiki/{slug}/index.html"] = self.not_written(slug, by)
         for name in ("style.css", "app.js"):
             out[f"assets/{name}"] = (ASSETS / name).read_bytes()
+        for path in (ASSETS / "icons").iterdir():
+            if path.suffix in (".svg", ".png"):
+                out[f"assets/icons/{path.name}"] = path.read_bytes()
+        out["manifest.webmanifest"] = manifest()
         return out
 
 

@@ -1,3 +1,5 @@
+import json
+import struct
 import sys, tempfile, unittest
 from html.parser import HTMLParser
 from pathlib import Path
@@ -175,6 +177,19 @@ class Topics(unittest.TestCase):
             for slug in slugs:
                 self.assertIn(f"../../wiki/{slug}/", shown)
                 self.assertIn(f"../../{name}", [h for h, _ in Links(files[f"wiki/{slug}/index.html"]).found])
+
+
+class AppIcon(unittest.TestCase):
+    def test_every_page_names_the_icon_and_the_files_exist_at_the_stated_size(self):
+        files = wiki.Site().files()
+        for name in ("index.html", "wiki/gato/index.html", "tema/animales/index.html"):
+            root = "../" * name.count("/") or "./"
+            self.assertIn(f'href="{root}manifest.webmanifest"', files[name])
+            self.assertIn(f'href="{root}assets/icons/apple-touch-icon.png"', files[name])
+        sizes = {i["src"]: i["sizes"] for i in json.loads(files["manifest.webmanifest"])["icons"]}
+        for path, size in {**sizes, "assets/icons/apple-touch-icon.png": "180x180"}.items():
+            width, height = struct.unpack(">II", files[path][16:24])
+            self.assertEqual(f"{width}x{height}", size)
 
 
 if __name__ == "__main__":
