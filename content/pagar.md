@@ -2,7 +2,7 @@
 category: Acciones
 picture: money 10 16 46 56, phone 66 10 22 72
 alt: Dinero y un teléfono para pagar
-see: dinero, comprar, tarjeta
+see: dinero, comprar, tarjeta, deuda
 ---
 
 | Palabra | [verbo]

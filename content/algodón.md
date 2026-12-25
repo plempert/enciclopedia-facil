@@ -15,7 +15,7 @@ El *algodón* [viene|venir] de una [planta]. Es [blanco] y muy [suave]. Con él 
 La [ropa] de algodón es [buena|bueno] para el [calor], porque [deja|dejar] [pasar] el [aire].
 
 ## Historia
-En [Perú|perú] ya [hacían|hacer] [telas|tela] de algodón [hace|hacer] miles de [años|año]. En Estados [Unidos|unir], muchas [personas|persona] [esclavas|esclavitud] [trabajaron|trabajar] en los [campos|campo] de algodón. Es una [parte] muy [triste] de su [historia].
+En [Perú|perú] ya [hacían|hacer] [telas|tela] de algodón [hace|hacer] miles de [años|año]. En [Estados Unidos|estados_unidos], muchas [personas|persona] [esclavas|esclavitud] [trabajaron|trabajar] en los [campos|campo] de algodón. Es una [parte] muy [triste] de su [historia].
 
 ## De azúcar
 El «algodón de [azúcar]» es [rosado] y [dulce]. En la [boca] no queda nada. En las [manos|mano] [queda|quedar] todo.

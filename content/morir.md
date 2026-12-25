@@ -17,7 +17,7 @@ see: vida, nacer, muerto
 ## Cuando alguien muere
 La [familia] y los [amigos|amigo] están [tristes|triste]. Es [normal] [llorar]. «Lo [siento|sentir] mucho» es una [frase] [amable] en ese [momento].
 
-## Día de Muertos
+## [Día de Muertos|día_de_muertos]
 En [México|méxico] [recuerdan|recordar] a sus [muertos|muerto] en [noviembre]. [Ponen|poner] [flores|flor], [comida] y [fotografías|fotografía]. No es un [día] [triste], porque la [familia] está [junta|junto].
 
 ## No siempre es de verdad

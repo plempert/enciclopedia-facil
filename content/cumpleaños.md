@@ -2,7 +2,7 @@
 category: Tiempo
 picture: cake 12 10 46 72, balloons 64 10 28 80
 alt: Un pastel con velas y globos
-see: fiesta, edad, regalo
+see: fiesta, edad, regalo, globo
 ---
 
 | Es | el [día] que [nacimos|nacer]

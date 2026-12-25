@@ -2,7 +2,7 @@
 category: Viajes y transporte
 picture: compass 32 14 36 70
 alt: Una brújula
-see: norte, mapa, camino
+see: norte, mapa, camino, este
 ---
 
 | Muestra | el [norte]

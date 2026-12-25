@@ -22,4 +22,4 @@ La [comida] de México es [famosa|famoso] en todo el mundo. Los [tacos|taco], el
 Los [mayas|maya] y los [aztecas|azteca] [vivían|vivir] allí antes de los [españoles|español]. Hoy podemos [visitar] sus [pirámides|pirámide].
 
 ## Fiestas
-El [Día|día] de [Muertos|muerto] es una [fiesta] muy [conocida|famoso] de México. Es en [noviembre].
+El [Día de Muertos|día_de_muertos] es una [fiesta] muy [conocida|famoso] de México. Es en [noviembre].

@@ -2,7 +2,7 @@
 category: Ciencia y espacio
 picture: rocket 10 6 28 86, moon 46 40 22 40, star 74 50 20 34
 alt: Un cohete, la luna y una estrella
-see: estrella, luna, planeta
+see: estrella, luna, planeta, universo, telescopio
 night: yes
 ---
 

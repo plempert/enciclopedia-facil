@@ -12,7 +12,7 @@ see: día, mes, calendario
 La *fecha* [dice|decir] el [día], el [mes] y el [año]. «El 5 de [mayo] de 2026» es una fecha. En [español] primero [va|ir] el [día].
 
 ## Cuidado
-En [España|españa], 3/4 es el tres de [abril]. En Estados [Unidos|unir] es el cuatro de [marzo]. Muchos [llegan|llegar] a la [fiesta] un [mes] antes.
+En [España|españa], 3/4 es el tres de [abril]. En [Estados Unidos|estados_unidos] es el cuatro de [marzo]. Muchos [llegan|llegar] a la [fiesta] un [mes] antes.
 
 ## Papeles
 «Fecha de [nacimiento|nacer]» quiere decir el [día] en que [naciste|nacer]. Está en todos los [papeles|papel].

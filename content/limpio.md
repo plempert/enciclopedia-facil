@@ -2,7 +2,7 @@
 category: Descripciones
 picture: shirt 6 14 40 72, soap 52 14 42 58
 alt: Una camisa limpia y jabón
-see: sucio, limpiar, lavar
+see: sucio, limpiar, lavar, higiene
 ---
 
 | Palabra | [adjetivo]

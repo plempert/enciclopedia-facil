@@ -15,7 +15,7 @@ Una [persona] *feliz* [siente|sentir] [alegría]. [Sonríe|sonreír] y [ríe|re�
 Muchas [cosas|cosa] [pequeñas|pequeño] nos [hacen|hacer] felices. Un [día] de [sol], un [amigo] o una [buena|bueno] [comida] son [ejemplos|ejemplo].
 
 ## Saludos
-«Feliz [cumpleaños]», «Feliz [Navidad|navidad]» y «Feliz [Año|año] [Nuevo|nuevo]» son [saludos|saludo] para una [fiesta].
+«Feliz [cumpleaños]», «Feliz [Navidad|navidad]» y «Feliz [Año Nuevo|año_nuevo]» son [saludos|saludo] para una [fiesta].
 
 ## Animales
 Un [perro] feliz [mueve|mover] la [cola].

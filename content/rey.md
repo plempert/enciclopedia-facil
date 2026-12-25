@@ -2,7 +2,7 @@
 category: Mundo y sociedad
 picture: crown 20 24 60 52
 alt: Una corona de oro
-see: país, historia, ajedrez
+see: país, historia, ajedrez, imperio, castillo
 ---
 
 | Formas | rey, reina

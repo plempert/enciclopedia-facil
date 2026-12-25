@@ -2,7 +2,7 @@
 category: Ciencia y espacio
 picture: moon 30 26 38 62, star 8 58 14 22, star 76 40 12 20
 alt: La luna y dos estrellas
-see: tierra, noche, sol
+see: tierra, noche, sol, ramadán
 night: yes
 ---
 

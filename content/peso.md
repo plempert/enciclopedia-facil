@@ -20,4 +20,4 @@ El [médico] [mira|mirar] el peso de un [bebé] cada [mes]. A un [adulto] no le 
 El peso también es una [moneda]. [México|méxico], [Colombia|colombia], [Argentina|argentina], [Chile|chile] y otros [países|país] tienen pesos. Pero un peso de [México|méxico] no vale lo mismo que uno de [Chile|chile].
 
 ## Libras
-En Estados [Unidos|unir] [usan|usar] [libras|libro]. Un kilo son un poco más de dos [libras|libro].
+En [Estados Unidos|estados_unidos] [usan|usar] [libras|libro]. Un kilo son un poco más de dos [libras|libro].

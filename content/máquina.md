@@ -2,7 +2,7 @@
 category: Tecnología
 picture: gear 8 16 36 60, car 46 12 48 50
 alt: Una rueda de máquina y un auto
-see: motor, robot, electricidad, ingeniero
+see: motor, robot, electricidad, ingeniero, tecnología
 ---
 
 | Ejemplos | [auto], [refrigerador], [computadora]

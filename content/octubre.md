@@ -16,7 +16,7 @@ see: mes, otoño, septiembre
 El 12 de octubre de 1492, Colón [llegó|llegar] a [América|américa]. En [España|españa] es [fiesta]. En muchos [países|país] de [América|américa] [recuerdan|recordar] ese [día] a los [pueblos|pueblo] que ya [vivían|vivir] allí.
 
 ## Halloween
-El 31 de octubre es Halloween. Dos [días|día] después es el [Día|día] de [Muertos|muerto]. En [México|méxico], las [tiendas|tienda] [venden|vender] [pan] de [muerto] todo el [mes].
+El 31 de octubre es Halloween. Dos [días|día] después es el [Día de Muertos|día_de_muertos]. En [México|méxico], las [tiendas|tienda] [venden|vender] [pan] de [muerto] todo el [mes].
 
 ## El nombre
 [Viene|venir] de «ocho», porque [hace|hacer] mucho [tiempo] era el [mes] ocho.

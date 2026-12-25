@@ -2,7 +2,7 @@
 category: Ciudad y lugares
 picture: bank 8 14 50 66, park 62 14 34 50
 alt: Un banco de dinero y un banco en el parque
-see: dinero, tarjeta, parque
+see: dinero, tarjeta, parque, ahorro, deuda
 ---
 
 | Guarda | [dinero]

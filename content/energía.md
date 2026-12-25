@@ -2,7 +2,7 @@
 category: Ciencia y espacio
 picture: sun 4 18 46 72, bolt 58 12 30 78
 alt: El sol y un rayo
-see: electricidad, sol, comida
+see: electricidad, sol, comida, átomo
 ---
 
 | Viene de | el [sol], la [comida], el [viento]

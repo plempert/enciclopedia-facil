@@ -7,7 +7,7 @@ see: semilla, frijol, leche
 
 | Es | una [planta] y su [semilla]
 | Hacemos | [leche], salsa, [aceite]
-| Países | [Argentina|argentina], [Brasil|brasil], Estados [Unidos|unir]
+| Países | [Argentina|argentina], [Brasil|brasil], [Estados Unidos|estados_unidos]
 
 La *soja* es una [planta] con [semillas|semilla] [pequeñas|pequeño]. Con ellas [hacemos|hacer] [leche], [aceite] y una salsa [negra|negro] muy [salada|salado]. [Viene|venir] de [Asia|asia].
 

@@ -2,7 +2,7 @@
 category: Ciencia y espacio
 picture: flask 12 10 34 74, magnifier 56 16 36 62
 alt: Un líquido morado y una lupa
-see: pregunta, naturaleza, médico
+see: pregunta, naturaleza, médico, átomo, evolución, tecnología
 ---
 
 | Estudia | la [naturaleza], el [cuerpo], las [estrellas|estrella]

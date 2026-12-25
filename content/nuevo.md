@@ -14,5 +14,5 @@ Algo *nuevo* [existe|existir] desde [hace|hacer] poco [tiempo]. Un [zapato] nuev
 ## Palabras nuevas
 Una [palabra] nueva es una [palabra] que no [conocíamos|conocer]. Cuando la [vemos|ver] muchas veces, ya no es nueva.
 
-## Año Nuevo
-El [Año|año] Nuevo es una [fiesta]. Es el primer [día] del [año].
+## [Año Nuevo|año_nuevo]
+El [Año Nuevo|año_nuevo] es una [fiesta]. Es el primer [día] del [año].

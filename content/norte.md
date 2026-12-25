@@ -2,7 +2,7 @@
 category: Mundo y sociedad
 picture: compass 24 10 52 80
 alt: Una brújula
-see: sur, mapa, dirección
+see: sur, mapa, dirección, este
 ---
 
 | Es | una [dirección]

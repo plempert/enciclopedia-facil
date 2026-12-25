@@ -20,5 +20,5 @@ Algunos [pájaros|pájaro] [vuelan|volar] a [lugares|lugar] con más [calor]. El
 ## En la escuela
 En [España|españa] y en [México|méxico], los [niños|niño] ya están en [clase] en otoño.
 
-## Día de Muertos
-En [México|méxico], el 2 de [noviembre] es el [Día|día] de [Muertos|muerto]. Las [familias|familia] [ponen|poner] [flores|flor] [amarillas|amarillo] y [comida] para [recordar] a sus [muertos|muerto].
+## [Día de Muertos|día_de_muertos]
+En [México|méxico], el 2 de [noviembre] es el [Día de Muertos|día_de_muertos]. Las [familias|familia] [ponen|poner] [flores|flor] [amarillas|amarillo] y [comida] para [recordar] a sus [muertos|muerto].

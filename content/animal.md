@@ -2,7 +2,7 @@
 category: Animales
 picture: cat 0 4 42 76, fish 42 8 28 30, bird 70 6 28 50
 alt: Un gato, un pez y un pájaro
-see: gato, pez, pájaro, veterinario
+see: gato, pez, pájaro, veterinario, evolución
 ---
 
 | Ejemplos | [gato], [ratón], [pez], [pájaro]

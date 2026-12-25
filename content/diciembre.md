@@ -2,7 +2,7 @@
 category: Tiempo
 picture: calendar 12 14 38 64, xmas 58 10 32 78
 alt: Un calendario y un árbol de Navidad
-see: mes, navidad, enero
+see: mes, navidad, enero, hanukkah
 ---
 
 | Es | el [mes] 12

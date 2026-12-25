@@ -17,7 +17,7 @@ El Pacífico es el más [grande]. El Atlántico está entre [América|américa] 
 ## Muy profundo
 En algunos [lugares|lugar] tiene once [kilómetros|kilómetro] de [profundidad|profundo]. Allí no hay [luz]. [Viven|vivir] [peces|pez] muy [raros|raro] que [hacen|hacer] su propia [luz].
 
-## Costa Rica y otros
+## [Costa Rica|costa_rica] y otros
 [Costa Rica|costa_rica], Panamá, [Colombia|colombia], [Guatemala|guatemala] y [México|méxico] tienen [playas|playa] en los dos [lados|lado].
 
 ## Basura

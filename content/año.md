@@ -18,4 +18,4 @@ En un año, la [Tierra|tierra] [da|dar] una [vuelta] al [sol]. Por eso hay [esta
 [Usamos|usar] los años para [decir] la [edad]. «Tengo 30 años» [habla|hablar] de la [edad]. En nuestro [cumpleaños] tenemos un año más.
 
 ## Fiesta
-El primer [día] de [enero] es el Año [Nuevo|nuevo]. Muchas [personas|persona] [hacen|hacer] una [fiesta] la [noche] antes.
+El primer [día] de [enero] es el [Año Nuevo|año_nuevo]. Muchas [personas|persona] [hacen|hacer] una [fiesta] la [noche] antes.

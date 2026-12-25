@@ -2,7 +2,7 @@
 category: Familia y personas
 picture: body 6 4 30 92, woman 34 4 30 92, child 64 4 28 60
 alt: Una familia
-see: madre, padre, hermano
+see: madre, padre, hermano, tradición
 ---
 
 | Personas | [padres|padre], [hijos|hijo], [abuelos|abuelo], [tíos|tío], [primos|primo]

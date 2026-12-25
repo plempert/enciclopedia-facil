@@ -12,7 +12,7 @@ see: mes, diciembre, otoño
 
 *Noviembre* es el [mes] 11 del [año]. Tiene 30 [días|día]. En [España|españa] es [otoño] y en [Argentina|argentina] es [primavera].
 
-## Día de Muertos
+## [Día de Muertos|día_de_muertos]
 El 1 y el 2 de noviembre, en [México|méxico], las [familias|familia] [recuerdan|recordar] a sus [muertos|muerto]. [Ponen|poner] [flores|flor] [naranjas|naranja], [velas|vela], [pan] y [fotografías|fotografía].
 
 ## El tiempo

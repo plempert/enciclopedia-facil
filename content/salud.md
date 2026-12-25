@@ -2,7 +2,7 @@
 category: Salud
 picture: apple 6 14 24 44, heart 36 20 28 50, run 70 8 24 80
 alt: Una manzana, un corazón y una persona que corre
-see: médico, ejercicio, comida
+see: médico, ejercicio, comida, higiene
 ---
 
 | Contrario | [enfermedad]

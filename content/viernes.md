@@ -21,4 +21,4 @@ A las cinco del viernes, la [oficina] está [vacía|vacío]. Un [problema] [nuev
 «¡Por fin es viernes!» es una de las [frases|frase] más [felices|feliz] del [español].
 
 ## Comer pescado
-En [Semana|semana] Santa, muchas [familias|familia] no [comen|comer] [carne] los viernes y [comen|comer] [pescado].
+En [Semana Santa|semana_santa], muchas [familias|familia] no [comen|comer] [carne] los viernes y [comen|comer] [pescado].

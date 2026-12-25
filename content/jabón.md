@@ -2,7 +2,7 @@
 category: Casa
 picture: soap 16 12 68 74
 alt: Jabón
-see: lavar, limpio, baño
+see: lavar, limpio, baño, higiene
 ---
 
 | Para | [lavar]

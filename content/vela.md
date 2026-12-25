@@ -2,7 +2,7 @@
 category: Fiestas y tradiciones
 picture: candle 14 8 26 82, cake 50 14 40 56
 alt: Una vela y un pastel
-see: luz, fuego, cumpleaños
+see: luz, fuego, cumpleaños, hanukkah
 ---
 
 | Da | [luz] y poco [calor]

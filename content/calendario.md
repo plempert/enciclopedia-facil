@@ -12,7 +12,7 @@ see: mes, día, fecha
 El *calendario* [muestra|mostrar] los [días|día] del [año]. Tiene doce [meses|mes]. Está en la [pared] de la [cocina] o en el [celular].
 
 ## La semana
-En [España|españa] y en [América|américa] del [Sur|sur], la [semana] del calendario [empieza|empezar] el [lunes]. En [México|méxico] y en Estados [Unidos|unir] muchas veces [empieza|empezar] el [domingo].
+En [España|españa] y en [América|américa] del [Sur|sur], la [semana] del calendario [empieza|empezar] el [lunes]. En [México|méxico] y en [Estados Unidos|estados_unidos] muchas veces [empieza|empezar] el [domingo].
 
 ## Los mayas
 Los [mayas|maya] tenían calendarios muy [buenos|bueno]. En 2012, algunas [personas|persona] [pensaron|pensar] que el [mundo] [terminaba|acabar], porque un calendario [maya] [terminaba|acabar]. Al [día] siguiente hubo [desayuno].

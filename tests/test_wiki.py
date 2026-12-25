@@ -100,8 +100,8 @@ class BuildTests(unittest.TestCase):
             self.assertNotIn("<h2><script>", p.html("wiki/gato/index.html"))
 
     def test_unknown_drawing_names_the_file(self):
-        with Project(gato=SMALL.replace("cat 0", "dragon 0")):
-            with self.assertRaisesRegex(wiki.PageError, "gato.md.*dragon"):
+        with Project(gato=SMALL.replace("cat 0", "no-such-drawing 0")):
+            with self.assertRaisesRegex(wiki.PageError, "gato.md.*no-such-drawing"):
                 wiki.build()
 
     def test_listening_appears_only_when_every_clip_exists(self):

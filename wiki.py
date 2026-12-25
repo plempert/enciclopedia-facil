@@ -71,7 +71,8 @@ def count_pages(n):
 
 
 # Names of several words, where every word takes a capital
-NAMES = {"costa_rica", "estados_unidos", "juegos_olímpicos", "reino_unido", "república_dominicana"}
+NAMES = {"costa_rica", "estados_unidos", "juegos_olímpicos", "reino_unido", "república_dominicana", "semana_santa",
+         "año_nuevo"}
 
 
 def title_of(slug):

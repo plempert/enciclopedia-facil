@@ -2,7 +2,7 @@
 category: Naturaleza
 picture: rock 8 10 48 58, mountain 58 8 38 60
 alt: Una piedra y una montaña de piedra
-see: duro, montaña, tierra
+see: duro, montaña, tierra, fósil
 ---
 
 | Es | [dura|duro]

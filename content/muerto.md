@@ -11,8 +11,8 @@ see: vivo, morir, noviembre
 
 Algo *muerto* no tiene [vida]. Una [planta] muerta está [seca|seco]. Una [persona] muerta ya no está con nosotros, pero la [recordamos|recordar].
 
-## Día de Muertos
-El 1 y el 2 de [noviembre] es el [Día|día] de Muertos en [México|méxico]. Las [familias|familia] [ponen|poner] una [mesa] con [flores|flor], [velas|vela], [pan] y la [comida] [favorita|favorito] de sus muertos. Hay [música] y calaveras de [azúcar].
+## [Día de Muertos|día_de_muertos]
+El 1 y el 2 de [noviembre] es el [Día de Muertos|día_de_muertos] en [México|méxico]. Las [familias|familia] [ponen|poner] una [mesa] con [flores|flor], [velas|vela], [pan] y la [comida] [favorita|favorito] de sus muertos. Hay [música] y calaveras de [azúcar].
 
 ## No es Halloween
 No es una [fiesta] de [miedo]. Es una [fiesta] de [amor] y de [memoria].

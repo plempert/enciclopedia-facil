@@ -2,7 +2,7 @@
 category: Escuela y conocimiento
 picture: pyramid 8 12 46 58, books 62 14 32 52
 alt: Una pirámide y unos libros
-see: pasado, antiguo, cuento
+see: pasado, antiguo, cuento, revolución, imperio
 ---
 
 | Es | lo que [pasó|pasar] antes

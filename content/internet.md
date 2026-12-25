@@ -2,7 +2,7 @@
 category: Tecnología
 picture: laptop 8 12 50 56, globe 64 18 30 52
 alt: Una computadora y el mundo
-see: computadora, celular, mensaje
+see: computadora, celular, mensaje, página_web, tecnología
 ---
 
 | Une | [computadoras|computadora] de todo el mundo

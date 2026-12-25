@@ -2,7 +2,7 @@
 category: Tecnología
 picture: laptop 12 12 76 74
 alt: Una computadora
-see: teclado, pantalla, internet
+see: teclado, pantalla, internet, inteligencia_artificial, página_web
 ---
 
 | Tiene | [pantalla], [teclado]

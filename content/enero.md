@@ -12,8 +12,8 @@ see: mes, año, diciembre
 
 *Enero* es el primer [mes] del [año]. Tiene 31 [días|día]. En [España|españa] [hace|hacer] [frío] y en [Argentina|argentina] [hace|hacer] [calor].
 
-## Año Nuevo
-El 1 de enero es [Año|año] [Nuevo|nuevo]. Casi todo está [cerrado]. Muchas [personas|persona] [duermen|dormir] hasta [tarde].
+## [Año Nuevo|año_nuevo]
+El 1 de enero es [Año Nuevo|año_nuevo]. Casi todo está [cerrado]. Muchas [personas|persona] [duermen|dormir] hasta [tarde].
 
 ## Los Reyes Magos
 El 6 de enero, los [niños|niño] de [España|españa], de [México|méxico] y de otros [países|país] [reciben|recibir] [regalos|regalo]. También [comen|comer] un [pan] [redondo] y [dulce].

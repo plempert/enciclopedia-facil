@@ -2,7 +2,7 @@
 category: Mundo y sociedad
 picture: compass 24 10 52 80
 alt: Una brújula
-see: norte, mapa, américa
+see: norte, mapa, américa, este
 ---
 
 | Es | una [dirección]

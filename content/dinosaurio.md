@@ -2,7 +2,7 @@
 category: Animales
 picture: dinosaur 16 12 68 74
 alt: Un dinosaurio verde
-see: reptil, hueso, fósil
+see: reptil, hueso, fósil, evolución
 ---
 
 | Tipo | [reptil]

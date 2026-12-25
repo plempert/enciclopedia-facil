@@ -2,7 +2,7 @@
 category: Ciencia y espacio
 picture: star 8 24 40 62, star 54 50 20 32, star 74 14 22 36
 alt: Tres estrellas
-see: sol, cielo, noche
+see: sol, cielo, noche, universo, telescopio
 night: yes
 ---
 
