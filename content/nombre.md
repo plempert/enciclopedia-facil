@@ -2,7 +2,7 @@
 category: Familia y personas
 picture: bubble 8 34 44 52, person 54 10 40 76
 alt: Una persona dice su nombre
-see: palabra, llamar, persona
+see: palabra, llamar, persona, pronombre
 ---
 
 | Ejemplos | Ana, María, José

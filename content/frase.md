@@ -2,7 +2,7 @@
 category: Palabras y gramática
 picture: bubble 8 26 50 62, paper 62 12 28 72
 alt: Una frase se dice o se escribe
-see: palabra, verbo, pregunta
+see: palabra, verbo, pregunta, preposición
 ---
 
 | Tiene | [palabras|palabra] y muchas veces un [verbo]

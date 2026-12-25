@@ -2,7 +2,7 @@
 category: Palabras y gramática
 picture: bubble 6 34 48 56, book 52 6 44 50
 alt: Las palabras se dicen y se escriben
-see: frase, letra, idioma
+see: frase, letra, idioma, adverbio, preposición, pronombre, plural
 ---
 
 | Tiene | [letras|letra] y [sonidos|sonido]

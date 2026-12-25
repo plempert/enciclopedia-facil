@@ -9,7 +9,7 @@ see: insecto, sangre, picar
 | Come | [líquido] de [plantas|planta] y [sangre]
 | Lugar | cerca del [agua]
 
-El *mosquito* es un [insecto] muy [pequeño]. Solo la hembra [pica|picante], porque [necesita|necesitar] [sangre] para sus [huevos|huevo]. Después la [piel] está [roja|rojo] y [pica|picante].
+El *mosquito* es un [insecto] muy [pequeño]. Solo la hembra [pica|picar], porque [necesita|necesitar] [sangre] para sus [huevos|huevo]. Después la [piel] está [roja|rojo] y [pica|picar].
 
 ## De noche
 [Apagamos|apagar] la [luz] y [cerramos|cerrar] los [ojos|ojo]. Entonces [oímos|oír] el mosquito cerca de la [oreja]. [Encendemos|encender] la [luz] y no está.

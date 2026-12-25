@@ -2,7 +2,7 @@
 category: Palabras y gramática
 picture: run 2 6 32 70, catsleep 36 6 32 40, bubble 68 40 28 40
 alt: Correr, dormir y hablar son verbos
-see: palabra, sustantivo, adjetivo
+see: palabra, sustantivo, adjetivo, adverbio, pronombre
 ---
 
 | Es | una [palabra]

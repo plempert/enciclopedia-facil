@@ -21,4 +21,4 @@ Muchas [personas|persona] tienen [miedo] de las arañas. Casi todas son [pequeñ
 Una araña en [casa] [come|comer] [mosquitos|mosquito] y [moscas|mosca]. Es un [trabajador|trabajo] que no [pide|pedir] [dinero].
 
 ## Peligro
-Algunas tienen [veneno] [fuerte]. Si una nos [pica|picante] y [duele|doler] mucho, [vamos|ir] al [médico].
+Algunas tienen [veneno] [fuerte]. Si una nos [pica|picar] y [duele|doler] mucho, [vamos|ir] al [médico].

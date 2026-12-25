@@ -15,7 +15,7 @@ La *propina* es un poco de [dinero] para [dar] las [gracias]. La [dejamos|dejar]
 En [México|méxico] es [común] [dejar] un diez o un quince por ciento. En [España|españa] [dejamos|dejar] unas [monedas|moneda] o nada. En [Estados Unidos|estados_unidos] es mucho más.
 
 ## En la cuenta
-En [Chile|chile] y en [Colombia|colombia], el [mesero] [pregunta] si [queremos|querer] [poner] la propina en la [cuenta|contar].
+En [Chile|chile] y en [Colombia|colombia], el [mesero] [pregunta] si [queremos|querer] [poner] la propina en la [cuenta].
 
 ## La cuenta en la cabeza
 Diez por ciento es [fácil]. Quince por ciento es [matemáticas] después del [postre].

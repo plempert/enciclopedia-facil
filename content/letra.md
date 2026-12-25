@@ -2,7 +2,7 @@
 category: Palabras y gramática
 picture: letters 10 26 80 50
 alt: Tres letras
-see: palabra, escribir, leer
+see: palabra, escribir, leer, consonante, vocal
 ---
 
 | Parte de | una [palabra]

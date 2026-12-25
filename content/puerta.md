@@ -2,7 +2,7 @@
 category: Casa
 picture: door 34 4 32 92
 alt: Una puerta abierta
-see: abrir, cerrar, casa
+see: abrir, cerrar, casa, salida
 ---
 
 | Parte de | una [casa], un [auto]
