@@ -12,7 +12,7 @@ see: bicicleta, pierna, carrera
 El *ciclismo* es el [deporte] de la [bicicleta]. Las [personas|persona] [mueven|mover] las [ruedas|rueda] con las [piernas|pierna]. Es [bueno] para el [corazón].
 
 ## Carreras
-En una [carrera] de ciclismo [gana|ganar] la [persona] más [rápida|rápido]. El Tour de [Francia|francia] es la [carrera] más [famosa|famoso]. [Dura|duro] unas tres [semanas|semana].
+En una [carrera] de ciclismo [gana|ganar] la [persona] más [rápida|rápido]. El Tour de [Francia|francia] es la [carrera] más [famosa|famoso]. [Dura|durar] unas tres [semanas|semana].
 
 ## En la montaña
 También hay ciclismo de [montaña]. La [bicicleta] tiene [ruedas|rueda] [gruesas|grueso].

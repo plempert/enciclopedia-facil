@@ -70,7 +70,13 @@ def count_pages(n):
     return "1 página" if n == 1 else f"{n} páginas"
 
 
+# Names of several words, where every word takes a capital
+NAMES = {"costa_rica", "estados_unidos", "juegos_olímpicos", "reino_unido", "república_dominicana"}
+
+
 def title_of(slug):
+    if slug in NAMES:
+        return slug.replace("_", " ").title()
     text = slug.replace("_", " ")
     return text[0].upper() + text[1:]
 

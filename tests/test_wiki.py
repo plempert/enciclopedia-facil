@@ -55,6 +55,10 @@ class Project:
 
 
 class ParseTests(unittest.TestCase):
+    def test_names_keep_their_capitals(self):
+        self.assertEqual(wiki.title_of("estados_unidos"), "Estados Unidos")
+        self.assertEqual(wiki.title_of("traje_de_baño"), "Traje de baño")
+
     def test_reads_a_page(self):
         page = wiki.parse_page("gato", PAGE)
         self.assertEqual(wiki.spoken(page), ["Gato.", "El gato bebe agua.", "¿Duerme?", "¡Sí!", "Vive en casas."])
